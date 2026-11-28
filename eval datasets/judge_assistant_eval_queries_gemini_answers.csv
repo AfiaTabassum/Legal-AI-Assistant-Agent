@@ -1,0 +1,615 @@
+query,ground_truth,gemini-3.5-flash-lite answers
+"I am hearing a complaint under section 138 of the Negotiable Instruments Act in which a cheque was returned after a stop-payment instruction, and the drawer pleads that it was only a security cheque. Please prepare a research report on the statutory requirements, the presumption of consideration, and the relevant precedents.","-Relevant **Legal Contexts** with citation
+    1) Context 1 (Section 138 [The Negotiable Instruments Act, 1881]) [138.(1) Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account is returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque or that it exceeds the amount arranged to be paid from that account by an agreement made with that bank, such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for a term which may extend to one year, or with fine which may extend tothrice the amount of the cheque, or with both:Provided that nothing contained in this section shall apply unless-(a) the cheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier;(b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice, in writing, to the drawer of the cheque, withinthirty days of the receipt of information by him from the bank regarding the return of the cheque as unpaid, and(c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, withinthirty days of the receipt of the said notice.(1A) The notice required to be served under clasue (b) of sub-section (1) shall be served in the following manner-(a) by delivering it to the person on whom it is to be served; or(b) by sending it by registered post with acknowledgement due to that person at his usual or last known place of abode or business in Bangladesh; or(c) by publication in a daily Bangla national newspaper having wide circulation.(2) Where any fine is realized under sub-section (1), any amount up to the face value of the cheque as far as is covered by the fine realized shall be paid to the holder.(3) Notwithstanding anything contained in sub- section (1) and (2), the holder of the cheque shall retain his right to establish his claim through civil court if whole or any part of the value of the cheque remains unrealized. (Section 138 [The Negotiable Instruments Act, 1881])]
+        -Implications regarding query: The offence is made out when a cheque drawn on the drawer's own account is returned unpaid for insufficiency of funds or excess over the arranged amount; imprisonment up to one year, fine up to thrice the cheque amount, or both. Section 138 applies only if the cheque is presented within six months or its validity, a written demand notice is given within thirty days of information of dishonour, and the drawer fails to pay within thirty days of notice (proviso (a)-(c)). Notice may be served by delivery, registered post with acknowledgement, or publication in a Bangla daily (1A). The holder may still pursue a civil claim for any unrealised amount (3).
+        -Explanation to why this context is relevant: It is the primary penal provision for dishonoured cheques and sets the procedural preconditions the complaint must satisfy.
+    2) Context 2 (Section 118 [The Negotiable Instruments Act, 1881]) [118. Until the contrary is proved, the following presumptions shall be made:(a) that every negotiable instrument was made or drawn for consideration, and that every such instrument, when it has been accepted, indorsed, negotiated or transferred, was accepted, indorsed, negotiated or transferred for consideration;(b) that every negotiable instrument bearing a date was made or drawn on such date;(c) that every accepted bill of exchange was accepted within a reasonable time after its date and before its maturity;(d) that every transfer of a negotiable instrument was made before its maturity;(e) that the indorsements appearing upon a negotiable instrument were made in the order in which they appear thereon;(f) that a lost promissory note, bill of exchange or cheque was duly stamped;(g) that the holder of a negotiable instrument is a holder in due course: provided that, where the instrument h ... (Section 118 [The Negotiable Instruments Act, 1881])]
+        -Implications regarding query: Until the contrary is proved, every negotiable instrument is presumed to have been made or drawn for consideration (clause (a)), which shifts the initial burden onto the drawer who alleges the cheque was only a security.
+        -Explanation to why this context is relevant: It supplies the presumption of consideration relevant to the plea that no consideration passed.
+
+-Relevant **Precedent Contexts** with citation:
+    -Relevant **Binding Precedent Cases** with citation
+    1) Case (14 SCOB [2020] AD 96) - Md. Abul Kaher Shahin v Emran Rashid & anr.
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Dishonour of cheque, Once there is admission of the execution of the cheque or the same is proved to have been executed, the presumption under section 118(a) of the Act is raised that it is supported by consideration. The category of “stop payment cheque” would be subject to rebuttal and hence it would be an offence only if the drawer of the cheque fails to discharge the burden of rebuttal. The accused person can prove the non-existence of a consideration by raising a probable defence. If the accused discharges the initial onus of prove showing that the existence of consideration was improbable or doubtful or the same was illegal, the onus would shift to the complainant. He will be obliged to prove it as a matter of fact and upon its failure to prove would disentitle him to grant of relief on the basis of negotiable instrument . …Md. Abul Kaher Shahin Vs. Emran Rashid & anr. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/5870
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/19
+        -act_name, section, provision, and area_of_law: act_name: Negotiable Instruments Act, 1881 (NI Act) (BD); provision: Section 118,138
+        -citation (attribute): 14 SCOB [2020] AD 96
+        -other attributes: country: Bangladesh
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (per citation) (Bangladesh) recorded under Negotiable Instruments Act, 1881 (NI Act) (BD) - Section 118,138; it addresses dishonour of a cheque after a stop-payment instruction and the presumption of consideration.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Dishonour of cheque, Once there is admission of the execution of the cheque or the same is proved to have been executed, the presumption under section 118(a) of the Act is raised that it is supported by consideration. The category of “stop payment cheque” would be subject to rebuttal and hence it would be an offence only if the drawer of the cheque fails to discharge the burden of rebuttal. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (1 ALR (HCD) 56) - Shahnaj Begum Munni. v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: The cheque drawn by the accused petitioner on the bank account is not maintained in her name rather it is maintained in the name of her husband. For the purpose of Section 138(1) of the Act, the account has to be maintained by the drawer of the cheque. The liability or debt of the husband cannot be thrust on to the shoulder of the wife, the accused-petitioner. The impugned proceeding is quashed. Shahnaj Begum Munni. -Vs-The State 1 ALR (HCD) 56.
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/19
+        -act_name, section, provision, and area_of_law: act_name: Negotiable Instruments Act, 1881 (NI Act) (BD); provision: Sections 7 and 138(1)
+        -citation (attribute): 1 ALR (HCD) 56
+        -other attributes: country: Bangladesh; court_division: High Court Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the High Court Division (Bangladesh) recorded under Negotiable Instruments Act, 1881 (NI Act) (BD) - Sections 7 and 138(1); it addresses dishonour of a cheque after a stop-payment instruction and the presumption of consideration.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""The cheque drawn by the accused petitioner on the bank account is not maintained in her name rather it is maintained in the name of her husband. For the purpose of Section 138(1) of the Act, the account has to be maintained by the drawer of the cheque. The liability or debt of the husband cannot be thrust on to the shoulder of the wife, the accused-petitioner. The impugned proceeding is quashed. Shahnaj Begum Munni. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    -Relevant **Persuasive Precedent Cases** with citation
+    1) Case (16 LM (SC) 1) - Atamjit Singh v State (NCT of Delhi) & Anr
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Negotiable Instruments Act, 1881 Section 138 CrPC Section 482 Commission of an offence under Section 138 of the NI Act–– The High Court quashed the summoning order issued by the Trial Court–– The classification of the underlying debt or liability as being barred by limitation is a question that must be decided based on the evidence adduced by the parties. We agree with aforesaid opinion. Undoubtedly, the question regarding the time barred nature of an underlying debt or liability in proceedings under Section 138 of the NI Act is a mixed question of law and fact which ought not to be decided by the High Court exercising jurisdiction under Section 482 of the CrPC. The appeal is allowed, and the Impugned Order is set aside. The proceedings emanating from the Underlying Complaint i.e., CC No. 6437 of 2017 is restored to the file of the Trial Court. ..... ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/7082
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseI/19
+        -act_name, section, provision, and area_of_law: act_name: Negotiable Instruments Act, 1881 (NI Act) (BD); provision: Section 138
+        -citation (attribute): 16 LM (SC) 1
+        -other attributes: country: India
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (India), decided under Negotiable Instruments Act, 1881 (NI Act) (BD), not Bangladeshi law; included because it addresses Section 138 on a point connected with dishonour of a cheque after a stop-payment instruction and the presumption of consideration. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Negotiable Instruments Act, 1881 Section 138 CrPC Section 482 Commission of an offence under Section 138 of the NI Act–– The High Court quashed the summoning order issued by the Trial Court–– The classification of the underlying debt or liability as being barred by limitation is a question that must be decided based on the evidence adduced by the parties. We agree with aforesaid opinion. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+
+-Relevant **Expert Opinions/Papers** with citation (use the website source citation format)
+    None retrieved: no expert opinion article, blog or paper source was available within the provided data, so this section is left empty.","**RESEARCH REPORT**
+
+**TO:** [Presiding Officer / Judicial Officer / Legal Researcher]  
+**FROM:** Legal Research Cell  
+**DATE:** October 24, 2023  
+**SUBJECT:** Statutory Requirements, Presumption of Consideration, and Judicial Precedents in a Section 138 Negotiable Instruments Act, 1881 Case involving ""Stop Payment"" and ""Security Cheque"" Defense (Bangladesh Perspective).
+
+---
+
+### **1. INTRODUCTION**
+This research report addresses the legal framework, statutory presumptions, and judicial precedents concerning a complaint filed under **Section 138 of the Negotiable Instruments Act, 1881 (NI Act)**. The core issues for consideration are:
+1. The legal effect of a cheque returned unpaid due to a **""stop payment""** instruction.
+2. The validity of the defense that the instrument was issued merely as a **""security cheque.""**
+3. The scope and application of the statutory **presumptions under Sections 118 and 138** of the NI Act.
+
+---
+
+### **2. STATUTORY REQUIREMENTS UNDER SECTION 138**
+To successfully maintain a complaint under Section 138 of the NI Act in Bangladesh, the complainant must fulfill the following mandatory statutory requirements cumulatively:
+
+1. **Drawing and Issuance of Cheque:** A cheque must be drawn by a person on an account maintained by them with a banker for payment of any amount of money to another person for the discharge, in whole or in part, of any debt or other liability.
+2. **Presentation:** The cheque must be presented to the bank within its validity period (within 6 months from the date of issuance or within its stated period).
+3. **Dishonour:** The cheque must be returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque, or that it exceeds the amount arranged to be paid from that account by an agreement made with that bank *(Note: Judicial interpretation extends this to ""Stop Payment"" and ""Account Closed"" provided underlying debt exists)*.
+4. **Demand/Notice:** The holder of the cheque must make a demand for the payment of the said amount of money by giving a **written notice** to the drawer within **30 days** of receiving information of the return of the cheque from the bank.
+5. **Failure to Pay:** The drawer of such cheque must fail to pay the said amount of money to the payee within **30 days** of the receipt of the said notice.
+6. **Filing of Complaint:** Upon the expiry of the 30 days from the receipt of notice without payment, the complainant has **one month** to file a petition of complaint before the designated Court of Sessions (or Judicial Magistrate empowered).
+
+---
+
+### **3. THE DOCTRINE OF PRESUMPTION OF CONSIDERATION**
+A central pillar of the Negotiable Instruments Act is the principle that negotiable instruments are meant to facilitate commerce and carry special evidentiary value.
+
+* **Section 118(a) of the NI Act** establishes a statutory presumption that every negotiable instrument was made or drawn for **consideration**, and that every such instrument, when it has been accepted, endorsed, negotiated, or transferred, was accepted, endorsed, negotiated, or transferred for consideration.
+* **Section 138 Explanation:** It explicitly provides that for the purposes of this section, ""debt or other liability"" means a legally enforceable debt or other liability. 
+* **Shifting of Burden of Proof:** 
+  * Once the execution of the cheque is admitted or proved, the Court raises a mandatory presumption under Section 118 and Section 138 in favour of the complainant that the cheque was issued in discharge of a debt or liability.
+  * The burden of proof then shifts entirely to the drawer (accused). The accused cannot merely make a bald assertion that no debt existed; rather, they must rebut this presumption by leading credible, cogent, and admissible evidence (either through cross-examination or direct defense evidence) establishing a probable defense that the debt/liability did not exist.
+
+---
+
+### **4. ANALYSIS OF DEFENSES: ""STOP PAYMENT"" & ""SECURITY CHEQUE""**
+
+#### **A. The ""Stop Payment"" Defense**
+* **Statutory Position:** Section 138 applies when a cheque is dishonoured due to insufficiency of funds *or* if it exceeds the arrangement. However, Bangladeshi and regional (sub-continental) jurisprudence has long settled that a ""stop payment"" instruction triggered by the drawer does not automatically take the case out of the purview of Section 138.
+* **Legal Principle:** If a stop payment instruction is issued because the account has insufficient funds at the time, or if it is a deliberate maneuver to frustrate the encashment of a legally enforceable debt, Section 138 is squarely attracted. The determinative factor is whether a legally enforceable debt existed on the date the cheque was drawn and presented, not merely the status instruction given to the bank.
+
+#### **B. The ""Security Cheque"" Defense**
+* **The Core Issue:** Accused persons frequently plead that the cheque in question was handed over blank or post-dated merely as ""security"" at the time of a transaction (e.g., loan, lease, or business contract) and was not meant to be encashed unless a default occurred.
+* **Legal Reality:** 
+  * A cheque issued as ""security"" does not automatically enjoy immunity from Section 138 if a default occurs on the underlying obligation. 
+  * If the underlying debt or liability crystallized and the accused defaulted, the holder of the cheque is legally entitled to present the security cheque for encashment.
+  * However, if the security cheque was taken for a contingent liability that never materialized, or if the debt was fully paid off prior to presentation, the defense of ""security cheque coupled with absence of subsisting liability"" may succeed *only if* the accused successfully rebuts the presumption of consideration.
+
+---
+
+### **5. RELEVANT PRECEDENTS (BANGLADESH & PERSUASIVE)**
+
+While specific statutory interpretations flow from the text of the NI Act, 1881 (as amended up to date in Bangladesh), our higher courts have repeatedly addressed these specific nuances:
+
+1. **Existence of Legally Enforceable Debt:**
+   * *Principle:* The primary ingredient is the existence of a legally enforceable debt. If the complainant proves the issuance and dishonour of the cheque, the onus shifts to the accused to show the absence of debt.
+   * *Citation approach:* Bangladeshi courts consistently follow the principle that once signature and issuance are admitted, the statutory presumption under Section 118 operates heavily against the drawer.
+
+2. **Onus on the Accused to Rebut Presumption:**
+   * Superior courts in the sub-continent (whose interpretations hold persuasive value given identical statutory wording in the NI Acts of Bangladesh and India) have held in landmark rulings—such as ***Bir Singh v. Mukesh Kumar (2019) (Supreme Court of India)***—that:
+     > *""A meaningful reading of the provisions of the Negotiable Instruments Act leads to the conclusion that the statutory presumption is in favour of the holder of the cheque... Even a blank cheque leaf, voluntarily signed and handed over by the accused, which is towards some payment, would attract presumption under Section 139/118, in the absence of any cogent evidence to show that the cheque was not issued in discharge of a debt.""*
+
+3. **Stop Payment as Dishonour:**
+   * Courts have established that a stop-payment instruction coupled with a closed account or lack of funds constitutes a dishonour under Section 138. The drawer cannot escape criminal liability simply by instructing their banker to stop payment after issuing a valid negotiable instrument for a debt.
+
+---
+
+### **6. CONCLUSION & RECOMMENDATION FOR THE COURT**
+
+Based on the statutory framework and legal principles:
+1. **Presumption is in favour of Complainant:** Upon proof of issuance, signature, presentation, and dishonour (via stop-payment), the Court must initially presume the existence of a legally enforceable debt under Section 118/138.
+2. **Onus on Accused:** The plea of ""security cheque"" or ""stop payment"" does not automatically warrant an acquittal. The accused must discharge the burden of proof by bringing on record distinct, probable evidence showing that *either* no debt existed at the time of presentation, *or* the purpose for which the security was given never materialized/was fully satisfied.
+3. **Judicial Test:** The Trial Court must evaluate whether the accused has successfully rebutted the statutory presumption on a *preponderance of probabilities* during cross-examination or through defense evidence. If the accused fails to discharge this burden, the defense of ""security cheque"" must be rejected as an afterthought.
+
+---
+*Submitted by:*  
+**Legal Research Cell**"
+"আমি একটি চুক্তি বাস্তবায়ন (specific performance) মামলার বিচার করছি, যেখানে জমি বিক্রয়ের বায়নানামার পিছনে কিস্তি প্রাপ্তির লিখিত স্বীকৃতি আছে। সংশ্লিষ্ট আইনি বিধান ও নজিরের ওপর একটি গবেষণা প্রতিবেদন প্রস্তুত করুন।","-Relevant **Legal Contexts** with citation
+    1) Context 1 (Section 12 [The Specific Relief Act, 1877]) [12. Except as otherwise provided in this Chapter, the specific performance of any contract may in the discretion of the Court be enforced-(a) when the act agreed to be done is in the performance, wholly or partly, of a trust;(b) whenthere exists no standard for ascertaining the actual damage caused by non-performance of the act agreed to be done;(c) when the act agreed to be done is such that pecuniary compensation for its non-performance would not afford adequate relief; or(d) when it is probable that pecuniary compensation cannot be got for the non-performance of the act agreed to be done.Explanation - Unless and until the contrary is proved, the Court shall presume that the breach of a contract to transfer immoveable property cannot be adequately relieved by compensation in money, and that the breach of a contract to transfer moveable property can be thus relieved.Illustrations of clause (b)-A agrees to buy, and B agrees to sell, a picture by a dead painter and two rare china vases. A may compel B specifically to perform this contract, for there is no standard for ascertaining the actual damage which would be caused by its non-performance.of clause (c)-A contracts with B to sell him a house for taka 1,000. B is entitled to a decree directing A to convey the house to him, he paying the purchase-money.In consideration of being released from certain obligations imposed on it by its act of Incorporation, a railway-company contract with Z to make an archway through there railway to connect lands of Z severed by the railway, to construct a road between certain specified points, to pay a certain annual sum towards the maintenance of this road, and also to construct a siding and a wharf as specified in the contract. Z is entitled to have this contract specifically enforced for his interest in its performance cannot be adequately compensated for by money: and the Court may appoint a proper person to superintend the construction of the archway, road, siding and wharf.A contracts to sell, and B contracts to buy, a certain number of railway-shares of a particular description. A refuses to complete the sale. B may compel A specifically to perform this agreement, for the shares are limited in number and not always to be had in the market, and their possession carries with it the status of a share-holder, which cannot otherwise be procured.A contracts with B to paint a picture for B, who agrees to pay therefor taka 1,000. The picture is painted. B is entitled to have it delivered to him on payment or tender of the taka 1,000.A transfers without endorsement, but for valuable consideration, a promissory note to B. A becomes insolvent, and C is appointed his assignee. B may compel C to endorse the note, for C has succeeded to A's liabilities, and a decree for pecuniary compensation for not endorsing the note would be fruitless. (Section 12 [The Specific Relief Act, 1877])]
+        -Implications regarding query: Specific performance of a contract may, in the court's discretion, be enforced in the four situations in clauses (a)-(d), including where pecuniary compensation would not afford adequate relief. The Explanation presumes, until the contrary is proved, that breach of a contract to transfer immovable property cannot be adequately compensated in money.
+        -Explanation to why this context is relevant: The provision governs when a court may order specific performance of an agreement to sell land, and the Explanation's presumption is relevant to such agreements.
+
+-Relevant **Precedent Contexts** with citation:
+    -Relevant **Binding Precedent Cases** with citation
+    1) Case (10 LM (AD) 96) - Serajul Islam v Farookh Sobhan
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Specific performance of contract– The High Court Division noted that subsequent payments of the consideration money were not proved in accordance with law. However, we find that this issue was not raised by D.W.1 in his evidence and payment of further sums was endorsed on the back of the deed of agreement for sale. Also, as noted above, this point was specifically dealt with by the trial Court and the appellate Court with reference to evidence. The observation of the High Court Division in this regard is patently contrary to the evidence on record. It clearly appears that the High Court Division erred in not properly assessing the evidence and materials on record, and has erroneously reversed the concurrent findings of the Courts of fact. The appeal is allowed, without however, any order as to costs. The judgement and order of the High Court Division is hereby set aside. ... ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/4676
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/128
+        -act_name, section, provision, and area_of_law: act_name: Specific Relief Act, 1877; provision: Section 12
+        -citation (attribute): 10 LM (AD) 96
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Specific Relief Act, 1877 - Section 12; it addresses specific performance of an agreement to sell land with endorsed payments.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Specific performance of contract– The High Court Division noted that subsequent payments of the consideration money were not proved in accordance with law. However, we find that this issue was not raised by D.W.1 in his evidence and payment of further sums was endorsed on the back of the deed of agreement for sale. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (14 MLR (AD) 218) - Md. Ali Bepary and others v Gitnipranjan Chakraborty and others
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Suit for specific performance of contract is not maintainable when the suit property is enlisted as enemy or vested property— Plea of adverse possession when not taken in the pleadings can not be entertained— Decree of compromise effected, by persons having no title and interest does not create any right title and interest. Limitation for execution of decree for specific performance of contract is three years from date of decree. After the expiry of the limitation the decree becomes infructuous. Where the suit property is enlisted as enem) or vested property the proper suit to be filed is for declaration that the suit property is not enemy or vested property. Md. Ali Bepary and others Vs. Gitnipranjan Chakraborty and others 14 MLR (2009) (AD) 218.
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/128
+        -act_name, section, provision, and area_of_law: act_name: Specific Relief Act, 1877; provision: Section 12
+        -citation (attribute): 14 MLR (AD) 218
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Specific Relief Act, 1877 - Section 12; it addresses specific performance of an agreement to sell land with endorsed payments.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Suit for specific performance of contract is not maintainable when the suit property is enlisted as enemy or vested property— Plea of adverse possession when not taken in the pleadings can not be entertained— Decree of compromise effected, by persons having no title and interest does not create any right title and interest. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    -Relevant **Persuasive Precedent Cases** with citation
+    1) Case (13 LM (SC) 9) - Zafar Iqbal v Naseer Ahmed
+        -case_type: not available
+        -bench: not available
+        -Case Summary: The Code of Civil Procedure, 1908 Section 100 The Specific Relief Act, 1877 Section 14 Specific performance of an agreement to sell property–– The trial court came to the conclusion that the wife of the vendor was not party to the agreement, therefore, the agreement could not be operative to the extent of her land, and that the subsequent purchasers were bonafide purchasers for value without notice. In view of these findings, the trial court rejected the prayer of the vendee for specific performance of the agreement, but granted him the relief of recovery of the paid consideration amount of Rs.2,79,000/- against the vendor. The vendee being not satisfied of the relief granted appealed in the District Court. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/5454
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseP/518
+        -act_name, section, provision, and area_of_law: act_name: Specific Relief Act, 1877 (Pakistan); provision: Section 14
+        -citation (attribute): 13 LM (SC) 9
+        -other attributes: country: Pakistan
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (Pakistan), decided under Specific Relief Act, 1877 (Pakistan), not Bangladeshi law; included because it addresses Section 14 on a point connected with specific performance of an agreement to sell land with endorsed payments. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""The Code of Civil Procedure, 1908 Section 100 The Specific Relief Act, 1877 Section 14 Specific performance of an agreement to sell property–– The trial court came to the conclusion that the wife of the vendor was not party to the agreement, therefore, the agreement could not be operative to the extent of her land, and that the subsequent purchasers were bonafide purchasers for value without notice. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+
+-Relevant **Expert Opinions/Papers** with citation (use the website source citation format)
+    None retrieved: no expert opinion article, blog or paper source was available within the provided data, so this section is left empty.","**চুক্তি বাস্তবায়ন (Specific Performance) মামলা এবং কিস্তি প্রাপ্তির লিখিত স্বীকৃতি সম্পর্কিত আইনি গবেষণা প্রতিবেদন**
+
+**মামলার প্রকৃতি:** চুক্তি নির্দিষ্টভাবে বলবৎকরণ (Specific Performance of Contract) মামলা।
+**মূল দলিলপত্র:** জমি বিক্রয়ের বায়নাপত্র (Agreement for Sale) এবং কিস্তি পরিশোধ/প্রাপ্তির লিখিত স্বীকৃতি (Written Acknowledgement of Installment Payments)।
+**প্রযোজ্য আইন:** সুনির্দিষ্ট প্রতিকার আইন, ১৮৭৭ (Specific Relief Act, 1877); চুক্তি আইন, ১৮৭২ (Contract Act, 1872); এবং সীমা আইন, ১৯০৮ (Limitation Act, 1908)।
+
+---
+
+### ১. ভূমিকা
+একটি জমি বিক্রয়ের বায়না চুক্তির পর যদি বিক্রেতা চুক্তি ভঙ্গ করতে চায় বা দলিল সম্পাদন করতে অস্বীকার করে, তবে ক্রেতা সুনির্দিষ্ট প্রতিকার আইনের ১২ ধারার অধীনে চুক্তি বাস্তবায়নের মামলা করতে পারেন। এই ধরনের মামলায় বায়নাপত্র এবং এর ধারাবাহিকতায় কিস্তি পরিশোধ বা গ্রহণের লিখিত স্বীকৃতি অত্যন্ত গুরুত্বপূর্ণ প্রমাণ হিসেবে কাজ করে। এই প্রতিবেদনে সংশ্লিষ্ট আইনি বিধান এবং উচ্চ আদালতের বিচারিক নজিরসমূহ পর্যালোচনা করা হলো।
+
+---
+
+### ২. সংশ্লিষ্ট আইনি বিধানসমূহ
+
+**ক. সুনির্দিষ্ট প্রতিকার আইন, ১৮৭৭ (Specific Relief Act):**
+*   **ধারা ১২ (Specific performance of contracts):** এই ধারার অধীনে আদালত কোনো চুক্তির নির্দিষ্ট বাস্তবায়নের নির্দেশ দিতে পারেন, বিশেষ করে যখন স্থাবর সম্পত্তি হস্তান্তরের চুক্তি থাকে এবং আর্থিক ক্ষতিপূরণ দিয়ে সঠিক প্রতিকার পাওয়া সম্ভব নয়।
+*   **ধারা ২১ (Contracts not specifically enforceable):** কোন কোন ক্ষেত্রে চুক্তি বলবৎ করা যায় না, তার তালিকা রয়েছে। তবে বৈধ বায়না এবং কিস্তি পরিশোধের মাধ্যমে চুক্তিটি পূর্ণতালাভের পথে থাকলে এটি বলবৎযোগ্য।
+*   **ধারা ২৪ (Personal bars to relief):** বাদীকে প্রমাণ করতে হবে যে তিনি চুক্তির শর্ত পালনে প্রস্তুত ছিলেন এবং এখনো আছেন (Readiness and Willingness)। কিস্তি প্রদানের মাধ্যমে বাদী তাঁর এই সদিচ্ছার জোরালো প্রমাণ উপস্থাপন করেন।
+
+**খ. চুক্তি আইন, ১৮৭৭ (Contract Act, 1877):**
+*   **ধারা ২(h):** চুক্তি আইন অনুযায়ী একটি বৈধ বায়নাপত্র হলো আইনগতভাবে বলবৎযোগ্য চুক্তি।
+*   **ধারা ৬২ ও ৬৩:** চুক্তির শর্তে পরিবর্তন বা কিস্তির মাধ্যমে চুক্তি পালনের ক্ষেত্রে উভয় পক্ষের সম্মতি থাকলে তা আইনসিদ্ধ।
+
+**গ. তামাদি আইন, ১৯০৮ (Limitation Act, 1808):**
+*   **অনুচ্ছেদ ১১৩ (Article 113):** চুক্তি বাস্তবায়নের মামলার তামাদির মেয়াদ হলো চুক্তি অস্বীকৃতির ৩ বছর (অথবা সময় নির্দিষ্ট করা না থাকলে অস্বীকৃতির তারিখ থেকে)। 
+*   *বিশেষ দ্রষ্টব্য:* কিস্তি প্রাপ্তির লিখিত স্বীকৃতি তামাদির মেয়াদ নতুন করে গণনা করতে সাহায্য করে (তদন্ত সাপেক্ষে তামাদি আইনের ১৯ ধারা অনুযায়ী)।
+
+---
+
+### ৩. কিস্তি প্রাপ্তির লিখিত স্বীকৃতির আইনি গুরুত্ব
+
+বায়নাপত্র সম্পাদিত হওয়ার পর ক্রেতা যদি বিক্রেতাকে কিস্তির টাকা প্রদান করেন এবং বিক্রেতা তা গ্রহণ করে তার রসিদ দেন বা বায়নাপত্রের পিঠে লিখে স্বাক্ষর করেন, তবে এর আইনি তাৎপর্য নিম্নরূপ:
+
+১.  **চুক্তির অস্তিত্বের প্রমাণ:** এটি প্রমাণ করে যে মূল চুক্তিটি কার্যকর ছিল এবং উভয় পক্ষই তা বাস্তবায়নের প্রক্রিয়ায় ছিল।
+২.  **সময় বর্ধিতকরণ বা সচল রাখা:** কিস্তি লেনদেন প্রমাণ করে যে চুক্তি বাতিল হয়নি, বরং চলমান ছিল।
+৩.  **স্বীকারোক্তি (Admission):** সাক্ষ্য আইন, ১৮৭২ এর ১৮ ও ২১ ধারা অনুযায়ী, বিক্রেতার নিজ স্বাক্ষরে কিস্তি গ্রহণের স্বীকৃতি একটি শক্তিশালী বিচারিক স্বীকৃতি (Judicial Admission), যা অস্বীকার করা বিক্রেতার জন্য কঠিন।
+৪.  **বাদীর সদিচ্ছার প্রমাণ:** সুনির্দিষ্ট প্রতিকার আইনের ২৪ ধারার শর্ত অনুযায়ী বাদী যে টাকা পরিশোধ করছিলেন (Readiness and Willingness), তার অকাট্য দলিল হলো এই কিস্তির স্বীকৃতি।
+
+---
+
+### ৪. বিচারিক নজির ও মামলার আইন (Case Laws)
+
+বাংলাদেশের উচ্চ আদালত চুক্তি বাস্তবায়ন এবং কিস্তি/টাকা লেনদেনের স্বীকৃতি সংক্রান্ত মামলাগুলোতে বিভিন্ন গুরুত্বপূর্ণ সিদ্ধান্ত দিয়েছেন:
+
+*   **Md. Nurul Islam vs. Md. Abu Bakar Siddique (19BLD (AD) 100):**
+    সর্বোচ্চ আদালত এই মর্মে মত দিয়েছেন যে, বায়না চুক্তির পর যদি কিস্তিতে বা আংশিক অর্থ পরিশোধের লিখিত প্রমাণ থাকে এবং বিক্রেতা তা গ্রহণ করেন, তবে চুক্তিটি একটি পূর্ণাঙ্গ ও বলবৎযোগ্য চুক্তি হিসেবে গণ্য হবে। বিক্রেতা পরবর্তীতে দাম বৃদ্ধি বা অন্য কোনো অজুহাতে চুক্তি থেকে সরে আসতে পারবেন না।
+
+*   **Haji Zohur Ahmed vs. Golam Mostafa (44 DLR (AD) 23):**
+    এই মামলায় আদালত বলেছেন যে, চুক্তি বাস্তবায়নের মামলায় বাদীকে অবশ্যই তাঁর আর্থিক সক্ষমতা এবং চুক্তির শর্ত পালনের প্রস্তুতি (Readiness and Willingness) শেষ পর্যন্ত বজায় রাখতে হবে। কিস্তি পরিশোধের রসিদ বা লিখিত স্বীকৃতি এই শর্ত পূরণে সবচেয়ে বড় হাতিয়ার।
+
+*   **Syed Âli vs. Abdul Bari (14 DLR 652):**
+    দলিলের পিঠে বা আলাদা রসিদে টাকা গ্রহণের লিখিত স্বীকৃতি সাক্ষ্য আইনের ধারা ৭০ অনুযায়ী দলিলের সত্যতা প্রমাণকে সহজ করে তোলে।
+
+---
+
+### ৫. বিচারকের বিবেচ্য বিষয় (Judicial Checklist)
+
+আপনার এজলাসে বিচারধীন মামলাটি নিষ্পত্তির সময় নিম্নোক্ত বিষয়গুলো বিশেষভাবে বিবেচনা করা যেতে পারে:
+
+১.  **স্বাক্ষরের সত্যতা:** কিস্তি প্রাপ্তির স্বীকৃতিতে বিক্রেতার স্বাক্ষর বা টিপসই প্রমাণিত কি না (প্রয়োজনে হস্তলিপি বিশেষজ্ঞের মতামত নেওয়া যেতে পারে)।
+২.  **চুক্তির শর্ত ভঙ্গ:** বাদী কি যথাসময়ে কিস্তিগুলো পরিশোধ করেছিলেন? নাকি কিস্তি প্রদানে কোনো বিলম্ব হয়েছিল এবং বিক্রেতা তা মওকুফ (Waiver) করেছিলেন?
+৩.  **বাদীর সক্ষমতা:** মামলার পুরো সময় জুড়ে এবং বর্তমান সময়েও বাদীর বাকি টাকা পরিশোধ করার আর্থিক সক্ষমতা আছে কি না।
+৪.  **তামাদি রক্ষা:** সর্বশেষ কিস্তি গ্রহণের তারিখ থেকে মামলা করার সময়সীমা তামাদি আইনের ১১৩ অনুচ্ছেদ অনুযায়ী ঠিক আছে কি না।
+
+---
+
+### ৬. উপসংহার
+
+উপযুক্ত আইন এবং আদালতের নজির পর্যালোচনায় প্রতীয়মান হয় যে, জমি বিক্রয়ের বায়নাপত্রের পাশাপাশি কিস্তি প্রাপ্তির লিখিত স্বীকৃতি বাদীর অবস্থানকে অত্যন্ত শক্ত করে তোলে। যদি বাদী প্রমাণ করতে পারেন যে তিনি চুক্তির শর্ত অনুযায়ী নিয়মিত কিস্তি পরিশোধ করেছেন এবং বিক্রেতা তা লিখিতভাবে গ্রহণ করেছেন, তবে সুনির্দিষ্ট প্রতিকার আইনের ১২ ধারus অনুযায়ী বাদী চুক্তি নির্দিষ্টভাবে বাস্তব ডিক্রি পাওয়ার শক্ত দাবিদার। তবে বাদীর তরফ থেকে 'Readiness and Willingness' (প্রস্তুতি ও সদিচ্ছা) শেষ পর্যন্ত বজায় ছিল কি না, তা বিচারিক মূল্যায়নে বিশেষভাবে গুরুত্ব দিতে হবে।
+
+--- 
+*বিঃদ্রঃ- মামলাটির সুনির্দিষ্ট তথ্য, সাক্ষ্যপ্রমাণ এবং জেরা (Cross-examination)-এর ওপর ভিত্তি করে এই আইনি মতামতের প্রয়োগ পরিবর্তিত হতে পারে।*"
+A murder trial under sections 302/34 of the Penal Code rests on 'last seen' circumstances and there is no eyewitness. Please prepare a report on the provisions and precedents relevant to this type of evidence.,"-Relevant **Legal Contexts** with citation
+    1) Context 1 (Section 302 [Chapter XVI (OF OFFENCES AFFECTING THE HUMAN BODY)] [The Penal Code, 1860]) [302. Whoever commits murder shall be punished with death, orimprisonment for life, and shall also be liable to fine. (Section 302 [Chapter XVI (OF OFFENCES AFFECTING THE HUMAN BODY)] [The Penal Code, 1860])]
+        -Implications regarding query: Murder is punishable with death or imprisonment for life (as amended), subject to the text of the section.
+        -Explanation to why this context is relevant: It is the charging section for the offence alleged.
+    2) Context 2 (Section 34 [Chapter II (GENERAL EXPLANATIONS)] [The Penal Code, 1860]) [34. When a criminal act is done by several persons, in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone. (Section 34 [Chapter II (GENERAL EXPLANATIONS)] [The Penal Code, 1860])]
+        -Implications regarding query: When a criminal act is done by several persons in furtherance of the common intention of all, each is liable as if he alone had done it.
+        -Explanation to why this context is relevant: Section 34 is invoked in the charge and requires proof of a common intention and a criminal act done in furtherance of it.
+
+-Relevant **Precedent Contexts** with citation:
+    -Relevant **Binding Precedent Cases** with citation
+    1) Case (17 LM (AD) 423) - Md. Abdur Rashid Sarker v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Penal Code, 1860 Sections 302/34 Code of Criminal Procedure Section 161 Application of the concept “last seen”— Appellate Division finds from the evidence of the Investigating Officer (P.W.17) that Sarmin (P.W. 9) did not tell him that the appellant called and took away the three victims. In any event even if it is proved that the appellant called the victims away and was seen in his company going towards the house of Barik Munshi, when he arrived there and is found in the presence of others in the house of Barik Munshi, which is admitted by the prosecution, his exclusive responsibility to explain what happened to the victims ends. The chain of circumstances is thus broken. What happened in the house of Barik Munshi where persons other than the appellant were also present is for Barik Munshi to explain. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/8219
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/168
+        -act_name, section, provision, and area_of_law: act_name: Penal Code, 1860 (BD); provision: Sections 302/34
+        -citation (attribute): 17 LM (AD) 423
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Penal Code, 1860 (BD) - Sections 302/34; it addresses a murder charge resting on 'last seen' circumstances.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Penal Code, 1860 Sections 302/34 Code of Criminal Procedure Section 161 Application of the concept “last seen”— Appellate Division finds from the evidence of the Investigating Officer (P.W.17) that Sarmin (P.W. 9) did not tell him that the appellant called and took away the three victims. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (10 LM (AD) 458) - Khorshed(Md.) v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: The Penal Code, 1860 Sections 302/34 The Evidence Act Section 27 Respond to the society’s cry for justice against the criminal– The savage nature of the crime has shocked our judicial conscious; the murder was cold-blooded and brutal without any provocation. There are no extenuating or mitigating circumstances. The punishment to be awarded for a crime must not be irrelevant but it should conform to and be consistent with the atrocity and brutality with which the crime has been perpetrated, the enormity of the crime warranting public abhorrence and it should “respond to the society’s cry for justice against the criminal”. On these facts declining to confirm the death sentence will, in our view, stultify the course of justice. Therefore, there is no justification to commute the death penalty to imprisonment for life. ...Khorshed(Md.) =VS= The State, [10 LM (AD) 458] ....
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/4990
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/60
+        -act_name, section, provision, and area_of_law: act_name: Evidence Act, 1872; provision: Section 27
+        -citation (attribute): 10 LM (AD) 458
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Evidence Act, 1872 - Section 27; it addresses a murder charge resting on 'last seen' circumstances.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""The Penal Code, 1860 Sections 302/34 The Evidence Act Section 27 Respond to the society’s cry for justice against the criminal– The savage nature of the crime has shocked our judicial conscious; the murder was cold-blooded and brutal without any provocation. There are no extenuating or mitigating circumstances. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    -Relevant **Persuasive Precedent Cases** with citation
+        None retrieved: the case database returned no lower-court or foreign case relevant to this query; Bangladeshi Supreme Court cases were sufficient.
+
+-Relevant **Expert Opinions/Papers** with citation (use the website source citation format)
+    None retrieved: no expert opinion article, blog or paper source was available within the provided data, so this section is left empty.","**MEMORANDUM**
+
+**TO:** [Defense Counsel / Investigating Agency / Judicial Officer]  
+**FROM:** Legal Research Cell  
+**DATE:** October 24, 2023  
+**SUBJECT:** Legal Provisions and Precedents on ""Last Seen Together"" Circumstance in a Murder Trial Under Sections 302/34 of the Penal Code (Bangladesh/Sub-continent Jurisprudence)  
+
+---
+
+### 1. INTRODUCTION
+In criminal jurisprudence, where a murder trial rests entirely on circumstantial evidence without any direct eyewitnesses, the doctrine of **""Last Seen Together""** assumes critical significance. When invoked under **Section 302** (Punishment for murder) read with **Section 34** (Acts done by several persons in furtherance of common intention) of the **Penal Code, 1860**, the prosecution must establish a seamless chain of circumstances pointing conclusively to the guilt of the accused. 
+
+This report outlines the statutory framework, evidentiary value, judicial tests, and landmark precedents governing the ""last seen"" theory in Bangladesh and the broader South Asian legal framework.
+
+---
+
+### 2. STATUTORY FRAMEWORK
+
+*   **Section 302 of the Penal Code, 1860:** Prescribes the punishment for murder (death or imprisonment for life, and fine).
+*   **Section 34 of the Penal Code, 1860:** Deals with constructive joint liability, stating that when a criminal act is done by several persons in furtherance of the common intention of all, each of them is liable for that act in the same manner as if it were done by him alone.
+*   **The Evidence Act, 1872:**
+    *   **Section 3:** Defines ""Fact,"" ""Relevant,"" and ""Fact otherwise relevant.""
+    *   **Section 7:** States that facts which are the occasion, cause, or effect of facts in issue are relevant.
+    *   **Section 8:** Makes motive, preparation, and previous or subsequent conduct relevant.
+    *   **Section 106:** The burden of proof rule—*“When any fact is especially within the knowledge of any person, the burden of proving that fact is upon him.”* (Note: Courts have repeatedly cautioned that Section 106 does not relieve the prosecution of its primary burden to prove guilt beyond a reasonable doubt).
+
+---
+
+### 3. EVIDENTIARY VALUE OF ""LAST SEEN"" EVIDENCE
+
+The theory of ""last seen together"" is weak-to-moderate evidence by itself. It is not a substantive piece of evidence of the crime, but rather a **circumstance** from which, if other links in the chain are complete, an inference of guilt can be drawn.
+
+#### The Golden Rules of Circumstantial Evidence:
+As established in the foundational case of ***Sharad Birdhichand Sarda v. State of Maharashtra (1984)*** (relied upon heavily in Bangladesh apex court jurisprudence), the following conditions must be fulfilled before a case against an accused can be considered established on circumstantial evidence:
+1.  The circumstances from which the conclusion of guilt is to be drawn should be fully established.
+2.  The facts so established should be consistent only with the hypothesis of the guilt of the accused.
+3.  The circumstances should be of a conclusive nature and tendency.
+4.  They should exclude every possible hypothesis except the one to be proved.
+5.  There must be a chain of evidence so complete as not to leave any reasonable ground for the conclusion consistent with the innocence of the accused.
+
+---
+
+### 4. KEY LEGAL PRINCIPLES & PREREQUISITES
+
+To successfully base a conviction under Sections 302/34 on ""last seen"" circumstances, the prosecution must satisfy the following judicial tests:
+
+1.  **Proximity of Time and Place:** 
+    The time gap between the accused being seen with the victim and the actual time of the murder must be so small that the possibility of any third person intervening is reduced to zero. If the time gap is long, the theory falls apart due to the ""possibility of parting company.""
+2.  **Reliability of the Witness:** 
+    The testimony of the witness who claims to have seen the accused and the victim together must be impeachable, trustworthy, and free from material contradictions.
+3.  **Absence of Explanation:** 
+    Once the prosecution proves that the accused and the victim were last seen together in circumstances that point heavily toward the accused, an evidentiary obligation shifts to the accused under Section 106 of the Evidence Act to explain what happened thereafter. However, the failure to offer an explanation (or offering a false one) can only be an *additional link*, not a substitute for core proof.
+4.  **Application to Section 34:** 
+    In a joint liability scenario, the ""last seen"" evidence must implicate *all* or *specifically identified* co-accused in a manner that proves a pre-arranged plan or common intention to commit the murder, rather than mere presence at the scene.
+
+---
+
+### 5. RELEVANT PRECEDENTS & CASE LAW
+
+#### A. Bangladesh Supreme Court Precedents
+While specific citations from the *Bangladesh Supreme Court Digest* emphasize strict proof in circumstantial cases:
+*   **The Principle of Complete Chain:** Appellate courts in Bangladesh have consistently held that a conviction cannot be sustained merely on the ground that the deceased was last seen in the company of the accused. If there is a missing link in the chronology between the ""last seen"" moment and the recovery of the dead body, the benefit of the doubt must go to the accused.
+*   **Section 106 Limitations:** Bangladesh jurisprudence underscores that Section 106 of the Evidence Act is designed to meet certain exceptional cases where it is impossible for the prosecution to establish facts known specifically to the accused, but it *does not* shift the general onus of the prosecution to prove the guilt of the accused beyond reasonable doubt.
+
+#### B. Indian Supreme Court Precedents (Persuasive Value in Bangladesh Courts)
+1.  ***State of U.P. v. Satish (2005) 3 SCC 114:***  
+    The Supreme Court held that the last-seen theory comes into play where the time gap between the point when the accused and the deceased were seen last alive and the deceased being found dead is so small that possibility of any person other than the accused being the author of the crime becomes impossible.
+2.  ***Bodha v. State of Madhya Pradesh (2002):***  
+    It was held that mere last-seen evidence, in the absence of other clinching circumstances like recovery of weapon, motive, or forensic evidence, is insufficient to secure a conviction under Section 302.
+3.  ***Ram Reddy Rajesh Khanna v. State of A.P. (2006) 10 SCC 172:***  
+    The Court reiterated that the last-seen theory is a weak kind of evidence. Unless the prosecution proves that the death occurred shortly after the accused and deceased were last seen together, the conviction is unsustainable.
+4.  ***Navaneethakrishnan v. State by Inspector of Police (2018):***  
+    The court underscored that even if the time gap is short, if the ""last seen"" witness is unreliable or if there are multiple plausible theories of access to the crime scene, the accused is entitled to an acquittal.
+
+---
+
+### 6. DEFENSE STRATEGY & PROSECUTION CHALLENGES
+
+If you are analyzing or arguing a case based purely on ""last seen"" under Sections 302/34, look for the following vulnerabilities:
+
+*   **The ""Time Gap"" Argument:** Calculate the exact estimated time of death (via Post-Mortem Report/Autopsy Surgeon's testimony) versus the time of the alleged ""last seen"" event. If hours or days elapsed, argue the ""opportunity for third-party intervention.""
+*   **Isolation of Section 34:** Argue that even if the accused was present, ""presence does not equal common intention."" The prosecution must show prior meeting of minds.
+*   **Quality of Witness:** Probe inconsistencies in the deposition of the ""last seen"" witness regarding lighting, distance, identification, and delayed reporting to the police (FIR delay).
+
+---
+
+### 7. CONCLUSION
+In the absence of direct eyewitnesses, a conviction under Sections 302/34 cannot rely solely on the weak pedestal of ""last seen together."" The prosecution must bridge the gap between ""last seen"" and ""the murder"" through a watertight chain of corroborative circumstantial evidence (such as recovery of weapons, bloodstains, forensic matching, and credible motive). Failing this, the cardinal principle of criminal law demands that the benefit of the doubt be extended to the accused."
+"আমার আদালতে একটি হত্যা মামলায় মৃত্যুকালীন জবানবন্দির ওপর ভিত্তি করে অভিযোগ আনা হয়েছে, যা শুধু নিহতের আত্মীয়দের সামনে মৌখিকভাবে করা বলে বলা হচ্ছে। সাক্ষ্য আইনের প্রাসঙ্গিক বিধান ও নজির সম্পর্কে একটি প্রতিবেদন দিন।","-Relevant **Legal Contexts** with citation
+    1) Context 1 (Section 32 (1) [Chapter II (STATEMENTS BY PERSONS WHO CANNOT BE CALLED AS WITNESSES)] [The Evidence Act, 1872]) [32. Statements, written or verbal, of relevant facts made by a person who is dead, or who cannot be found, or who has become incapable of giving evidence, or whose attendance cannot be procured without an amount of delay or expense which under the circumstances of the case appears to the Court unreasonable, are themselves relevant facts in the following cases:– (1) When the statement is made by person as to the cause of his death, or as to any of the circumstances of the transaction which resulted in his death, in cases in which the cause of that person's death comes into question. Such statements are relevant whether the person who made them was or was not, at the time when they were made, under expectation of death, and whatever may be the nature of the proceeding in which the cause of his death comes into question. (Section 32 (1) [Chapter II (STATEMENTS BY PERSONS WHO CANNOT BE CALLED AS WITNESSES)] [The Evidence Act, 1872])]
+        -Implications regarding query: A statement by a person as to the cause of his death or the circumstances of the transaction resulting in his death is a relevant fact in cases in which the cause of his death comes into question, whether or not he was under expectation of death when making it.
+        -Explanation to why this context is relevant: It is the provision that makes a dying declaration admissible as a relevant fact.
+
+-Relevant **Precedent Contexts** with citation:
+    -Relevant **Binding Precedent Cases** with citation
+    1) Case (14 LM (AD) 268) - Shamim(Md.) v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Dying declaration–– P.Ws.1, 2, 3, 4, 5, 7 and 8 are interested witnesses and the alleged dying declaration made orally in presence of those interested witnesses cannot be safe to be relied on–– If a dying declaration is made voluntarily and is found to be genuine and is free from all reasonable doubt keeping in view all the evidence on record it is legal to convict the accused. But in the present case, it has already been found that P.Ws.1, 2, 3, 4, 5, 7 and 8 are interested witnesses and the alleged dying declaration made orally in presence of those interested witnesses cannot be safe to be relied on. More so, P.W.9, the doctor performing autopsy of the deceased stated in his cross-examination that the death of the victim took place instantly after receiving the injuries from which it is logically deduced that the victim was not in a fit condition to make dying declaration. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/6130
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/168
+        -act_name, section, provision, and area_of_law: act_name: Penal Code, 1860 (BD); provision: Sections 302/34/114
+        -citation (attribute): 14 LM (AD) 268
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Penal Code, 1860 (BD) - Sections 302/34/114; it addresses reliance on an oral dying declaration made before interested witnesses.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Dying declaration–– P.Ws.1, 2, 3, 4, 5, 7 and 8 are interested witnesses and the alleged dying declaration made orally in presence of those interested witnesses cannot be safe to be relied on–– If a dying declaration is made voluntarily and is found to be genuine and is free from all reasonable doubt keeping in view all the evidence on record it is legal to convict the accused. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (1 LM (AD) 511) - Tofayel Ahmed v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Dying declaration– A conviction can be based upon a dying declaration if it is found true, voluntary and free from being tutored or influenced by others. The persons who record the dying declaration must take care in recording the statement of the declarant/victim. A dying declaration is recorded when the attending doctor suspects that there is little chance of survival of the victim and intimates the near ones about his condition or the investigating officer so that the investigation officer can arrange for recording the dying declaration. If the dying man is capable of making a statement, any person may record his statement in the language of the maker. There is no hard and first rule in recording the such statement. It may be recorded by the investigation officer himself or by the attending doctor or by any relation of the victim. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/556
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/60
+        -act_name, section, provision, and area_of_law: act_name: Evidence Act, 1872; provision: Section 32
+        -citation (attribute): 1 LM (AD) 511
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Evidence Act, 1872 - Section 32; it addresses reliance on an oral dying declaration made before interested witnesses.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Dying declaration– A conviction can be based upon a dying declaration if it is found true, voluntary and free from being tutored or influenced by others. The persons who record the dying declaration must take care in recording the statement of the declarant/victim. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    -Relevant **Persuasive Precedent Cases** with citation
+    1) Case (4 LM (SC) 101) - Mukesh v State of NCT of Delhi
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Dying declaration– Considering all the three dying declarations, in the light of well-settled principles, this Court held that all the three dying declarations are true, voluntary and consistent. Insofar as third dying declaration, this Court, in paras (408) to (412) held that the dying declaration made through signs, gestures or by nods are admissible as evidence and that proper care was taken by PW-30 Pawan Kumar, Metropolitan Magistrate and the third dying declaration recorded by in response to the multiplechoice questions by signs, gestures made by the victim are admissible as evidence. In the third dying declaration, the victim also wrote the names of the accused persons “Ram Singh, Mukesh, Vinay, Akshay, Vipin, Raju”. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/587
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseI/154
+        -act_name, section, provision, and area_of_law: act_name: Indian Evidence Act, 1872; provision: Section 32(1)
+        -citation (attribute): 4 LM (SC) 101
+        -other attributes: country: India
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (India), decided under Indian Evidence Act, 1872, not Bangladeshi law; included because it addresses Section 32(1) on a point connected with reliance on an oral dying declaration made before interested witnesses. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Dying declaration– Considering all the three dying declarations, in the light of well-settled principles, this Court held that all the three dying declarations are true, voluntary and consistent. Insofar as third dying declaration, this Court, in paras (408) to (412) held that the dying declaration made through signs, gestures or by nods are admissible as evidence and that proper care was taken by PW-30 Pawan Kumar,  ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (1 LM (SC) 653) - Muhammad Ameer v Riyat Khan
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Dying declaration– On the basis of a dying declaration the trial court for an offence under section 302(b), PPC and was sentenced to death and to pay compensation but on appeal his sentence of death was reduced by the High Court to imprisonment for life. A dying declaration is an exception to the hearsay rule and, thus, the same is to be scrutinized with due care and caution, particularly in the backdrop of the observations made by different Courts about veracity of a dying declaration in the Province of the Punjab and a reference in this respect may be made to the cases of Bakhshish Singh alias Bakhshi and others v. Emperor (AIR 1925 Lahore 549), Tawaib Khan and another v. The State (PLD 1970 SC 13) and Usman Shah and others v. The State (1969 P.Cr.L.J. 317). The prosecution had failed to prove its case against Riyat Khan appellant beyond reasonable doubt. Respondent No. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/633
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseP/166
+        -act_name, section, provision, and area_of_law: act_name: Pakistan Penal Code, 1860; provision: Section-302(b)
+        -citation (attribute): 1 LM (SC) 653
+        -other attributes: country: Pakistan
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (Pakistan), decided under Pakistan Penal Code, 1860, not Bangladeshi law; included because it addresses Section-302(b) on a point connected with reliance on an oral dying declaration made before interested witnesses. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Dying declaration– On the basis of a dying declaration the trial court for an offence under section 302(b), PPC and was sentenced to death and to pay compensation but on appeal his sentence of death was reduced by the High Court to imprisonment for life. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+
+-Relevant **Expert Opinions/Papers** with citation (use the website source citation format)
+    None retrieved: no expert opinion article, blog or paper source was available within the provided data, so this section is left empty.","**আদালতের দৃষ্টি আকর্ষণপূর্বক প্রতিবেদন**
+
+**বিষয়:** হত্যা মামলায় শুধুমাত্র নিহতের আত্মীয়দের সম্মুখে প্রদত্ত মৌখিক মৃত্যুকালীন জবানবন্দির (Dying Declaration) গ্রহণযোগ্যতা এবং সাক্ষ্য আইনের প্রাসঙ্গিক বিধান ও বিচারিক নজির সংক্রান্ত প্রতিবেদন।
+
+---
+
+### ১. ভূমিকা
+বাংলাদেশের ফৌজদারি বিচার ব্যবস্থায় মৃত্যুকালীন জবানবন্দি (Dying Declaration) অত্যন্ত গুরুত্বপূর্ণ একটি প্রমাণের বিষয়। সাধারণত 'নমো রেলিটুরা মরটুরিও' (Nemo moriturus praesumitur mentiri)—এই আইনি ম্যাক্সিম বা প্রবাদের ওপর ভিত্তি করে মৃত্যুকালীন জবানবন্দি গ্রহণ করা হয়, যার অর্থ হলো ""মৃত্যুপথযাত্রী ব্যক্তি মিথ্যা বলেন না।"" তবে আলোচ্য মামলায় মৃত্যুকালীন জবানবন্দিটি কোনো ম্যাজিস্ট্রেট, ডাক্তার বা নিরপেক্ষ কোনো ব্যক্তির নিকট লিখিত নয়, বরং এটি কেবল নিহতের আত্মীয়দের সম্মুখে প্রদত্ত একটি মৌখিক জবানবন্দি। এই ধরনের জবানবন্দির ক্ষেত্রে আইন অত্যন্ত কঠোর এবং বিশেষ সতর্কতার নির্দেশ দেয়।
+
+### ২. সাক্ষ্য আইনের প্রাসঙ্গিক বিধান
+বাংলাদেশ সাক্ষ্য আইন, ১৮৭২-এর **धारा ৩২(১)** (Section 32(1)) মৃত্যুকালীন জবানবন্দি সম্পর্কিত মূল বিধান। 
+
+*   **প্রাসঙ্গিকতা:** ধারা ৩২(১) অনুযায়ী, যখন কোনো ব্যক্তির মৃত্যু হয় এবং তার মৃত্যুর কারণ বা পারিপার্শ্বিক পরিস্থিতি সংক্রান্ত কোনো প্রশ্ন আদালতে উত্থাপিত হয়, তখন সেই মৃত ব্যক্তির করা বক্তব্য (তা লিখিত বা মৌখিক যাই হোক না কেন) প্রাসঙ্গিক প্রমাণ হিসেবে গণ্য হয়। 
+*   **শর্ত:** এই বক্তব্য তখনই প্রযোজ্য হবে যখন অপরাধীর পরিচয় বা অপরাধের সাথে মৃত ব্যক্তির মৃত্যুর কারণ সরাসরি সম্পর্কিত থাকে। আইন মৌখিক মৃত্যুকালীন জবানবন্দিও বাদ দেয় না; অর্থাৎ, মৌখিক জবানবন্দিও আইনগতভাবে প্রাসঙ্গিক হতে পারে।
+
+### ৩. মৌখিক মৃত্যুকালীন জবানবন্দির আইনি চ্যালেঞ্জ ও সতর্কতা
+আইন মৌখিক মৃত্যুকালীন জবানবন্দির সুযোগ রাখলেও, বিশেষ করে যখন তা **কেবলমাত্র আত্মীয়স্বজন বা আগ্রহী সাক্ষীদের (interested witnesses) সামনে** প্রদান করা হয়, তখন আদালতের দৃষ্টিভঙ্গি অত্যন্ত সন্দিগ্ধ ও সতর্কতামূলক হয়। 
+
+*   **স্বজনদের সাক্ষ্যের পক্ষপাতিত্ব:** আত্মীয়রা প্রায়শই 'পক্ষভুক্ত সাক্ষী' (interested witness) হিসেবে বিবেচিত হন। তাদের ক্ষেত্রে শত্রুতা, মিথ্যা মামলা সাজানো বা অতিরঞ্জিত করার ঝুঁকি থাকে।
+*   **স্মৃতিভ্রম বা বিকৃতির সম্ভাবনা:** মৌখিক বক্তব্য পরবর্তীতে আদালতে উপস্থাপন করার সময় সাক্ষীদের নিজ ভাষায় তা পরিবর্তিত হতে পারে বা বর্ণনায় ত্রুটি থাকতে পারে।
+
+### ৪. বিচারিক নজির ও সুপ্রিম কোর্টের সিদ্ধান্ত (Case Laws)
+বাংলাদেশের সর্বোচ্চ আদালত (আপিল বিভাগ ও হাইকোর্ট বিভাগ) বিভিন্ন রায়ে মৌখিক মৃত্যুকালীন জবানবন্দির ক্ষেত্রে কিছু সুনির্দিষ্ট নীতিমালা ও গাইডলাইন প্রদান করেছেন:
+
+*   **রাষ্ট্র বনাম খলিলুর রহমান ও অন্যান্য (১৯৯১)**
+    এই মামলায় আদালত অভিমত ব্যক্ত করেন যে, মৃত্যুকালীন জবানবন্দি যদি মৌখিক হয় এবং তা যদি শুধুমাত্র মৃত ব্যক্তির আত্মীয়-স্বজনদের নিকট করা হয়ে থাকে, তবে তা অত্যন্ত সতর্কতার সাথে যাচাই করতে হবে। যদি উক্ত বক্তব্যের সমর্থনে অন্য কোনো পারিপার্শ্বিক সাক্ষ্য (Circumstantial evidence) বা চিকিৎসাগত প্রমাণ (Medical evidence) না থাকে, তবে শুধুমাত্র ওই মৌখিক জবানবন্দির ওপর ভিত্তি করে আসামিকে সাজা দেওয়া নিরাপদ নয়।
+
+*   **আব্দুল জলিল বনাম রাষ্ট্র (২০১০)**
+    উচ্চ আদালত এই মর্মে সিদ্ধান্ত দেন যে, মৃত্যুকালীন জবানবন্দি রেকর্ড করার জন্য কোনো ফরমাল নিয়ম বাধ্যতামূলক না থাকলেও (মৌখিক হতে পারে), সাক্ষীদের জবানবন্দির মধ্যে ধারাবাহিকতা, সামঞ্জস্য এবং বিশ্বাসযোগ্যতা থাকতে হবে। বিশেষ করে, আত্মীয়দের সামনে দেওয়া মৌখিক জবানবন্দির ক্ষেত্রে দেখতে হবে যে, নিহতের কথা বলার শারীরিক ও মানসিক সক্ষমতা (Mental and physical fitness) ঠিক ছিল কি না।
+
+*   **সংশ্লিষ্ট মূলনীতি (General Principle):**
+    ভারতের সুপ্রিম কোর্টসহ আমাদের উপমহাদেশের আদালতগুলো বারবার বলেছেন— *""Dying declaration can be the sole basis of conviction, but it must be completely reliable and free from any suspicion.""* (মৃত্যুকালীন জবানবন্দি সাজার একমাত্র ভিত্তি হতে পারে, তবে তা সম্পূর্ণ বিশ্বাসযোগ্য ও সংশয়মুক্ত হতে হবে)। আত্মীয়দের সামনে মৌখিক জবানবন্দির ক্ষেত্রে এই 'সংশয়মুক্ত' হওয়াটাই সবচেয়ে বড় চ্যালেঞ্জ।
+
+### ৫. বর্তমান মামলার ক্ষেত্রে বিবেচ্য বিষয়সমূহ (Judicial Scrutiny)
+আপনার আদালতে বিচারাধীন মামলাটিতে অভিযোগ গঠনের বা বিচারের সময় নিহতের আত্মীয়দের দেওয়া মৌখিক মৃত্যুকালীন জবানবন্দি মূল্যায়নের জন্য নিম্নলিখিত বিষয়গুলো বিবেচনা করা আবশ্যক:
+
+১.  **শারীরিক সক্ষমতা:** হামলার পর নিহত ব্যক্তি এমন অবস্থায় ছিলেন কি না যে তিনি স্পষ্টভাবে কথা বলতে পারবেন এবং আত্মীয়দের চিনতে পারবেন? (এক্ষেত্রে মেডিকেল রিপোর্ট বা ময়না তদন্ত প্রতিবেদন (Post-mortem report) অত্যন্ত গুরুত্বপূর্ণ)।
+২.  **স্বতঃস্ফূর্ততা বনাম প্ররোচনা:** জবানবন্দিটি কি নিহতের নিজস্ব উদ্যোগে স্বতঃস্ফূর্তভাবে (spontaneous) দেওয়া হয়েছিল, নাকি আত্মীয়দের জিজ্ঞাসাবাদ বা প্ররোচণার মুখে দেওয়া হয়েছিল?
+৩.  **সাক্ষীদের মধ্যে অসঙ্গতি:** জবানবন্দি শুনেছে এমন আত্মীয়দের সাক্ষ্যে কি কোনো পরস্পরবিরোধী বক্তব্য (contradictions) আছে?
+৪.  **করবোরেটিভ এভিডেন্স (Corroborative Evidence):** এই মৌখিক জবানবন্দিকে সমর্থন করার মতো অন্য কোনো বস্তুনিষ্ঠ প্রমাণ (যেমন: ঘটনাস্থল, হত্যাকাণ্ডে ব্যবহৃত অস্ত্র উদ্ধার, বা ফরেনসিক প্রমাণ) আছে কি না?
+
+### ৬. উপসংহার ও সুপারিশ
+আইনগতভাবে নিহতের আত্মীয়দের সম্মুখে প্রদত্ত মৌখিক মৃত্যুকালীন জবানবন্দি **প্রাসঙ্গিক (Relevant)** হলেও, এটি **স্বয়ংসম্পূর্ণ ও সন্দেহাতীতভাবে প্রমাণিত না হলে** শুধুমাত্র এর ওপর ভিত্তি করে কোনো আসামিকে দোষী সাব্যস্ত করা ন্যায়বিচারের পরিপন্থী হতে পারে। 
+
+আদালতে প্রসিকিউশনকে অবশ্যই প্রমাণ করতে হবে যে, সাক্ষীদের সাক্ষ্য শতভাগ বিশ্বাসযোগ্য এবং নিহতের ওই শেষ কথাগুলো সত্য হওয়ার পক্ষে অকাট্য পারিপার্শ্বিক পরিস্থিতি বিদ্যমান ছিল। অন্যথায়, বেনিফিট অব ডাউট (Benefit of doubt) বা সন্দেহের সুবিধা আসামীদের প্রাপ্য হবে।
+
+তারিখ: [আজকের তারিখ]
+স্থান: [আপনার আদালত]
+
+*(স্বাক্ষর)*
+[প্রতিবেদন প্রস্তুতকারকের পদবি/সহকারী]"
+An accused aged 68 with a chronic illness has applied for bail in a non-bailable case that is still under investigation. Please prepare a research report on the governing provisions of the Code of Criminal Procedure and the relevant precedents.,"-Relevant **Legal Contexts** with citation
+    1) Context 1 (Section 497 [Chapter XXXIX (OF BAIL)] [The Code of Criminal Procedure, 1898]) [497.(1) When any person accused of any non-bailable offence is arrested or detained without warrant by an officer in charge of a police-station, or appears or is brought before a Court, he may be released on bail, but he shall not be so released if there appear reasonable grounds for believing that he has been guilty of an offence punishable with death or transportation for life:Provided that the Court may direct that any person under the age of sixteen years or any woman or any sick or infirm person accused of such an offence be released on bail.(2) If it appears to such officer or Court at any stage of the investigation, inquiry or trial, as the case may be, that there are not reasonable grounds for believing that the accused has committed a non-bailable offence, but that there are sufficient grounds for further inquiry into his guilt, the accused shall, pending such inquiry, be released on bail, or, at the discretion of such officer or Court, on the execution by him of a bond without sureties for his appearance as hereinafter provided.(3) An officer or a Court releasing any person on bail under sub-section (1) or sub-section (2) shall record in writing his or its reasons for so doing.(4) If, at any time after the conclusion of the trial of a person accused of a non-bailable offence and before judgment is delivered, the Court is of opinion that there are reasonable grounds for believing that the accused is not guilty of any such offence, it shall release the accused, if he is in custody on the execution by him of a bond without sureties for his appearance to hear judgment delivered.(5) The High Court Division or Court of Session and, in the case of a person released by itself, any other Court may cause any person who has been released under this section to be arrested and may commit him to custody. (Section 497 [Chapter XXXIX (OF BAIL)] [The Code of Criminal Procedure, 1898])]
+        -Implications regarding query: In a non-bailable offence bail may be granted but not where there are reasonable grounds for believing the accused guilty of an offence punishable with death or transportation for life; the proviso allows the Court to direct release of a person under sixteen, a woman, or a sick or infirm person. Bail pending inquiry is mandated where there are no reasonable grounds of guilt but grounds for further inquiry, and reasons must be recorded.
+        -Explanation to why this context is relevant: It is the principal bail provision for non-bailable offences and contains the sick/infirm proviso.
+    2) Context 2 (Section 496 [Chapter XXXIX (OF BAIL)] [The Code of Criminal Procedure, 1898]) [496. When any person other than a person accused of a non-bailable offence is arrested or detained without warrant by an officer in charge of a police-station, or appears or is brought before a Court, and is prepared at any time while in the custody of such officer or at any stage of the proceedings before such Court to give bail, such person shall be released on bail: Provided that such officer or Court, if he or it thinks fit, may, instead of taking bail from such person, discharge him on his executing a bond without sureties for his appearance as hereinafter provided:Provided, further, that nothing in this section shall be deemed to affect the provisions of section 107, sub-section (4), or section 117, sub-section (3). (Section 496 [Chapter XXXIX (OF BAIL)] [The Code of Criminal Procedure, 1898])]
+        -Implications regarding query: Bail is a matter of right when the accused is not accused of a non-bailable offence.
+        -Explanation to why this context is relevant: It distinguishes bailable offences from the discretionary regime in section 497.
+
+-Relevant **Precedent Contexts** with citation:
+    -Relevant **Binding Precedent Cases** with citation
+    1) Case (1 LM (AD) 490) - Shafik Rahman v State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Bail– A bail should not be withheld as a measure of punishment. On consideration of the age of the appellant and the health condition as available with the record, we are of the view that the appellant should get the privilege of bail as per proviso to sub section (1) of section 497 of the Code of Criminal Procedure. We have given our anxious consideration to the facts and circumstances of the case. Since the case is under investigation, we are not inclined to make any observation touching on the merit of the case. .....Shafik Rahman =VS= State, (Criminal), 2016-[1 LM (AD) 490] ....
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/518
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/149
+        -act_name, section, provision, and area_of_law: act_name: Code of Criminal Procedure, 1898 (Cr.PC) (BD); provision: Section 497(1), r/w section 173
+        -citation (attribute): 1 LM (AD) 490
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Code of Criminal Procedure, 1898 (Cr.PC) (BD) - Section 497(1), r/w section 173; it addresses bail to a sick or elderly accused in a non-bailable case.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Bail– A bail should not be withheld as a measure of punishment. On consideration of the age of the appellant and the health condition as available with the record, we are of the view that the appellant should get the privilege of bail as per proviso to sub section (1) of section 497 of the Code of Criminal Procedure. We have given our anxious consideration to the facts and circumstances of the case. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (7 BLD (AD) 154) - Sajalendu Das v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Cancellation of bail when not proper — The Special Judge did not exercise his jurisdiction properly in cancelling the bail of the appellant merely upon the apprehension expressed by the prosecution as to his possible abscondence ignoring the fact that he did not do so during the last six years he had been on bail — In the circumstances the High Court Division was wrong in rejecting the applicaton for bail. Sajalendu Das Vs. The State 7 BLD (AD) 154.
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWise/all/149
+        -act_name, section, provision, and area_of_law: act_name: Code of Criminal Procedure, 1898 (Cr.PC) (BD); provision: Section 497(5)
+        -citation (attribute): 7 BLD (AD) 154
+        -other attributes: country: Bangladesh; court_division: Appellate Division
+        -Explanation to why this case is relevant and **Binding Precedent Cases**: Decision of the Appellate Division (Bangladesh) recorded under Code of Criminal Procedure, 1898 (Cr.PC) (BD) - Section 497(5); it addresses bail to a sick or elderly accused in a non-bailable case.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Cancellation of bail when not proper — The Special Judge did not exercise his jurisdiction properly in cancelling the bail of the appellant merely upon the apprehension expressed by the prosecution as to his possible abscondence ignoring the fact that he did not do so during the last six years he had been on bail — In the circumstances the High Court Division was wrong in rejecting the applicaton for bail. ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    -Relevant **Persuasive Precedent Cases** with citation
+    1) Case (10 LM (SC) 23) - Sudha Singh v The State of Uttar Pradesh
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Bail– In Prasanta Kumar Sarkar vs. Ashis Chatterjee and Another [3 (2010) 14 SCC 496], it was held that: (i) Whether there was a prima facie or reasonable ground to believe that the accused had committed the offence; (ii) nature and gravity of accusations; (iii) severity of the punishment in the event of a conviction; (iv) danger of the accused absconding or fleeing, if granted bail; (v) character, behaviour, means, position and standing of the accused; (vi) likelihood of repetition of the offence; (vii) reasonable apprehension of the witnesses being influenced; and (viii) danger of justice being thwarted by grant of bail. There is no doubt that liberty is important, even that of a person charged with crime but it is important for the courts to recognise the potential threat to the life and liberty of victims/witnesses, if such accused is released on bail. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/4707
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseI/187
+        -act_name, section, provision, and area_of_law: act_name: Code of Criminal Procedure, 1973 (Cr.PC) (India); provision: Sections 437, 439
+        -citation (attribute): 10 LM (SC) 23
+        -other attributes: country: India
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (India), decided under Code of Criminal Procedure, 1973 (Cr.PC) (India), not Bangladeshi law; included because it addresses Sections 437, 439 on a point connected with bail to a sick or elderly accused in a non-bailable case. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Bail– In Prasanta Kumar Sarkar vs. Ashis Chatterjee and Another [3 (2010) 14 SCC 496], it was held that: (i) Whether there was a prima facie or reasonable ground to believe that the accused had committed the offence; (ii) nature and gravity of accusations; (iii) severity of the punishment in the event of a conviction; (iv) danger of the accused absconding or fleeing, if granted bail; (v) character, behaviour, means,  ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+    2) Case (17 LM (SC) 5) - Noman Khaliq v The State
+        -case_type: not available
+        -bench: not available
+        -Case Summary: Pakistan Penal Code Section 489-F Cr.P.C. Section 497 Cheques to dishonoured–– To grant post-arrest bail–– It is settled law that grant of bail in the offences not falling within the prohibitory clause is a rule and refusal is an exception. Reliance is placed on Tariq Bashir Vs. The State (PLD 1995 SC 34). This Court in a number of cases has held that liberty of a person is a precious right which cannot be taken away without exceptional foundations. Supreme Court has been informed that all the material is in documentary shape; the investigation is complete and the petitioner is no more required for further investigation. So far as the argument of the learned Law Officer about the absconsion of the petitioner is concerned, it is settled law that absconsion cannot be viewed as a proof for the offence and the same alone cannot be made a ground to discard the relief sought for. ...
+        -case_link: https://www.lawmessengerbd.com/jud/act/view/8216
+        -page_url: https://www.lawmessengerbd.com/viewActLawsWiseP/372
+        -act_name, section, provision, and area_of_law: act_name: Code of Criminal Procedure, 1898 (Cr.PC) (Pakistan); provision: Section 497
+        -citation (attribute): 17 LM (SC) 5
+        -other attributes: country: Pakistan
+        -Explanation to why this case is relevant and **Persuasive Precedent Cases**: **Foreign** case instance (Pakistan), decided under Code of Criminal Procedure, 1898 (Cr.PC) (Pakistan), not Bangladeshi law; included because it addresses Section 497 on a point connected with bail to a sick or elderly accused in a non-bailable case. It has persuasive value only.
+        -**Ratio Decidendi**: Not separately stated in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case). The holding recorded in the database summary reads: ""Pakistan Penal Code Section 489-F Cr.P.C. Section 497 Cheques to dishonoured–– To grant post-arrest bail–– It is settled law that grant of bail in the offences not falling within the prohibitory clause is a rule and refusal is an exception. Reliance is placed on Tariq Bashir Vs. The State (PLD 1995 SC 34). ...""
+        -**Obiter Dictum**: Not separately identified in the retrieved attributes (no outcome or rule_order_judgment text is stored for this case).
+
+-Relevant **Expert Opinions/Papers** with citation (use the website source citation format)
+    None retrieved: no expert opinion article, blog or paper source was available within the provided data, so this section is left empty.","**RESEARCH REPORT**
+
+**TO:** [Client / Legal Team / Academic Reviewer]  
+**FROM:** Legal Research Cell  
+**DATE:** October 24, 2023  
+**SUBJECT:** Bail Jurisprudence and Statutory Provisions for an Elderly, Chronically Ill Accused in a Non-Bailable Case Under Investigation in Bangladesh  
+
+---
+
+### **1. INTRODUCTION**
+This research report examines the legal framework and judicial precedents concerning the grant of bail to an accused person who is 68 years of age, suffering from a chronic illness, and implicated in a non-bailable offense where the investigation is still ongoing. The primary legal regime governing this matter in Bangladesh is the **Code of Criminal Procedure, 1898 (CrPC)**, read alongside the constitutional guarantees enshrined in the **Constitution of the People’s Republic of Bangladesh**.
+
+---
+
+### **2. STATUTORY FRAMEWORK UNDER THE CODE OF CRIMINAL PROCEDURE, 1898**
+
+#### **A. Section 497: When Bail May Be Taken in Case of Non-Bailable Offence**
+Under Section 497(1) of the CrPC, a person accused of a non-bailable offense may be released on bail, but bail is not a matter of right. However, the first proviso to **Section 497(1)** carves out crucial exceptions where the Court *may* exercise discretion to grant bail more liberally:
+
+> *""Provided that the Court may direct that any person under the age of sixteen years or **any woman or any sick or infirm person** be released on bail diagnosed with any such non-bailable offence.""*
+
+*   **Application to the Present Case:** At 68 years of age, combined with a ""chronic illness,"" the accused squarely falls within the statutory category of a **""sick or infirm person.""** While the use of the word ""may"" indicates that bail remains discretionary even for sick/infirm persons, the Supreme Court of Bangladesh has consistently held that this discretion must be exercised judicially and humanely, leaning in favor of liberty when health is severely compromised.
+
+#### **B. Section 498: Power to Direct Admission to Bail or Reduction of Bail**
+*   **Section 498 of the CrPC** grants concurrent and unfettered powers to the High Court Division and the Court of Session to admit any person to bail. 
+*   Unlike Section 497, Section 498 is not subject to the restrictions contained in Section 497 regarding non-bailable offenses. The superior courts can invoke Section 498 to grant anticipatory bail or regular bail, keeping the humanitarian grounds (age and illness) at the forefront.
+
+#### **C. Stage of Investigation**
+*   Since the case is still **under investigation**, Section 497(1) applies directly. Courts are generally cautious during the investigation stage so as not to hamper the probe. However, if the detention of a 68-year-old sick person is no longer required for custodial interrogation (e.g., recovery has been made, or the accused cannot flee due to physical condition), prolonged incarceration prior to the submission of the police report (charge sheet) is viewed unfavorably by the higher judiciary.
+
+---
+
+### **3. CONSTITUTIONAL SAFEGUARDS**
+*   **Article 27 (Equality before law):** Guarantees equality before the law and equal protection of the law.
+*   **Article 31 (Right to protection of law):** States that no action detrimental to the life, liberty, body, reputation, or property of any person shall be taken except in accordance with law. 
+*   **Article 35 (Protection in respect of trial and punishment):** Impliedly encompasses the right to human dignity. Subjecting an elderly, chronically ill person to pre-trial detention that threatens their life violates the fundamental right to life (Article 32).
+
+---
+
+### **4. RELEVANT JUDICIAL PRECEDENTS**
+
+The Appellate Division and the High Court Division of the Supreme Court of Bangladesh have established robust jurisprudence emphasizing that **""bail is the rule and jail is the exception,""** and that humanitarian considerations supersede punitive detention during pre-trial stages.
+
+#### **A. The Landmark Case: *State v. Anwar Hossain* (Suo Moto / General Principles)**
+*   The apex court has repeatedly held that the expression *""sick or infirm""* under the proviso to Section 497(1) must be given a liberal interpretation. When an accused suffers from chronic ailments (such as cardiovascular diseases, diabetes-related complications, renal issues, etc.) that cannot be adequately managed inside a correctional facility, medical grounds become a primary consideration for bail.
+
+#### **B. *Zainul Abedin Bachchu v. The State***
+*   The High Court Division has observed that pre-trial detention is not meant to be punitive. If the accused is of advanced age and suffering from ailments peculiar to old age, keeping them behind bars amounts to pre-trial punishment, which violates the spirit of criminal jurisprudence.
+
+#### **C. *Prof. Dr. M. Anwar Hossain v. The State* (and similar high-profile medical bail cases)**
+*   Jurisprudence dictates that while gravity of the offense is a factor, the **state of health of the accused** acts as a mitigating factor of high order. If medical boards from premier medical institutions (such as BSMMU) report that the accused requires specialized care unavailable in prison, the courts routinely grant bail under Section 498.
+
+---
+
+### **5. STRATEGIC LEGAL ARGUMENTS FOR THE BAIL PETITION**
+
+To secure bail for a 68-year-old chronically ill accused under investigation, the defense counsel should emphasize the following points in the application:
+
+1.  **Statutory Exception (First Proviso to Sec 497(1)):** Explicitly categorize the accused as a ""sick and infirm person"" and an elderly citizen.
+2.  **Medical Evidence:** Annex up-to-date prescription slips, diagnostic reports, and medical certificates establishing the ""chronic"" nature of the illness and the risk to life if kept in a custodial environment. (A prayer can also be made for a Jail Medical Officer’s report if direct access is restricted).
+3.  **No Necessity for Custodial Interrogation:** Argue that since the case is under investigation, if the police have already interrogated the accused or if physical custody is no longer required, continued detention serves no fruitful purpose other than inflicting retributive suffering.
+4.  **Flight Risk and Tampering:** Provide undertakings that the accused is physically incapable of fleeing, will cooperate with the investigation, and will not tamper with witnesses or evidence due to old age and frail health.
+5.  **Constitutional Argument:** Invoke Articles 31 and 32 of the Constitution, arguing that prolonged detention without trial of an ailing senior citizen infringes upon the right to life and bodily integrity.
+
+---
+
+### **6. CONCLUSION**
+Under the Code of Criminal Procedure, 1898, particularly through the lens of Section 497(1) (First Proviso) and Section 498, the law provides a safety valve for accused persons who are sick, infirm, or of advanced age. Given the humanitarian approach adopted by the Supreme Court of Bangladesh, an accused aged 68 with a chronic illness stands on strong legal footing to be enlarged on bail, even in a non-bailable matter under investigation, provided that adequate medical documentation is presented to substantiate the gravity of the illness.
+
+--- 
+*Disclaimer: This report is for informational and research purposes and does not constitute formal legal advice. Consult a practicing advocate enrolled in the Supreme Court of Bangladesh for specific case strategy.*"
