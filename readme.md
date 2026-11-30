@@ -99,3 +99,13 @@ To make sure your father’s final words are given the full legal weight they de
     *(Source: [Bangladesh Laws - Evidence Act](http://bdlaws.minlaw.gov.bd/act-24.html))*
 *   **Implications & Relevance:** This classification helps your legal counsel easily locate the statutory provisions in the Evidence Act to present a structured argument before the court.
 *   **বাংলা অনুবাদ ও গুরুত্ব:** মূল আইনের **অধ্যায় ২**-এর সঠিক শিরোনাম হলো *“যে সকল ব্যক্তির সাক্ষ্য দেওয়া সম্ভব নয়, তাঁদের বক্তব্য”*। এই সঠিক আইনি সূত্রটি জানার ফলে আপনার আইনজীবী আইনের বই থেকে সহজেই ধারাটি খুঁজে নিয়ে আদালতে জোরালো যুক্তি উপস্থাপন করতে পারবেন।
+
+
+
+
+## Team & Contributors
+
+* **[Afia Tabassum](https://github.com/AfiaTabassum)** – Backend Pipeline Design & Development
+* **[Ajmaeen Abid](https://github.com/ajmaeenabid)** – Dataset Collection, Scrapping, Cleaning & UI/UX Design
+* **[Nusrat Afifa Dina](https://github.com/Nusrat-Afifa-Dina)** – Component Building, Testing
+* **[Tasnia Taher Esha](https://github.com/Esha6322)** – Evaluation Dataset, Testing & Documentation
