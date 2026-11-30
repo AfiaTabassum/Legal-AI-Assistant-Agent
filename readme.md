@@ -105,7 +105,7 @@ To make sure your father’s final words are given the full legal weight they de
 
 ## Team & Contributors
 
-* **[Afia Tabassum](https://github.com/AfiaTabassum)** – Backend Pipeline Design & Development
+* **[Afia Tabassum](https://github.com/AfiaTabassum)** – Database design, Backend Pipeline Design & Development
 * **[Ajmaeen Abid](https://github.com/ajmaeenabid)** – Dataset Collection, Scrapping, Cleaning & UI/UX Design
-* **[Nusrat Afifa Dina](https://github.com/Nusrat-Afifa-Dina)** – Component Building, Testing
-* **[Tasnia Taher Esha](https://github.com/Esha6322)** – Evaluation Dataset, Testing & Documentation
+* **[Nusrat Afifa Dina](https://github.com/Nusrat-Afifa-Dina)** – Component(partial) Building, Testing(partial)
+* **[Tasnia Taher Esha](https://github.com/Esha6322)** – Evaluation Dataset, Testing(partial) & Documentation
